@@ -1,0 +1,21 @@
+{
+  "target": "num_orders",
+  "selected_model": "HistGradientBoosting",
+  "rows": 3650,
+  "test_rows": 730,
+  "metrics": [
+    {
+      "model": "Random Forest",
+      "MAE": 13.209799288778191,
+      "RMSE": 16.461153419863237,
+      "R2": 0.74240487386446
+    },
+    {
+      "model": "HistGradientBoosting",
+      "MAE": 12.772981503082438,
+      "RMSE": 15.945592452955019,
+      "R2": 0.758287875090474
+    }
+  ],
+  "note": "Metrics depend on dataset quality. Demo datasets are synthetic."
+}
